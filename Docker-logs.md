@@ -1,4 +1,4 @@
-retta@IBM-4062FR1 MINGW64 /c/raj/workspace/FEIMS_PORTAL
+```retta@IBM-4062FR1 MINGW64 /c/raj/workspace/FEIMS_PORTAL
 $ docker build -t t .
 Sending build context to Docker daemon  206.2MB
 Step 1/9 : FROM node:carbon
@@ -75,3 +75,15 @@ ReverseProxyStrategy: required HTTP request header "iv-user" not found.  Failing
 GET /favicon.ico 401 0.315 ms - -
 ReverseProxyStrategy: required HTTP request header "iv-user" not found.  Failing authentication.
 GET / 401 0.262 ms - -
+```
+
+
+```
+c:\raj\workspace\FEIMS_PORTAL>node ./bin/www
+No configuration file found for "undefined" environment using development instead
+Listening on Port: 7777
+ReverseProxyStrategy: required HTTP request header "iv-user" not found.  Failing authentication.
+GET / 401 3.055 ms - -
+ReverseProxyStrategy: required HTTP request header "iv-user" not found.  Failing authentication.
+GET / 401 1.595 ms - -
+```
